@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Asistencia Colegio</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1d4ed8">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>📋 Asistencia</h1>
+  <span id="estado-conexion">...</span>
+</header>
+
+<main id="app"></main>
+
+<nav class="tabs oculto" id="tabs">
+  <button data-vista="tomar" class="activo">Asistencia</button>
+  <button data-vista="informes">Informes</button>
+  <button data-vista="admin">Configurar</button>
+  <button data-vista="salir">Salir</button>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
